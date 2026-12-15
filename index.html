@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Karla's World</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body id="home">
+
+    <!-- NAVIGATION BAR -->
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About Me</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#languages">Languages</a>
+
+        <a href="#cats">My Cats</a>
+
+        <a href="#travel">Travel</a>
+
+        <a href="#bucket-list">Bucket List</a>
+
+        <a href="#contact">Contact</a>
+
+        <button class="theme-button"
+                id="themeButton"
+                onclick="toggleDarkMode()">
+
+            Dark Mode ☾
+
+        </button>
+
+    </nav>
+
+    <main class="container">
+
+        <!-- HEADER -->
+
+        <div class="header">
+
+            <h1>Welcome to Karla's World</h1>
+
+            <p>
+                A little bit about me, my life
+                &amp; my favorite things
+            </p>
+
+            <div id="clock"></div>
+
+            <div id="date"></div>
+
+        </div>
+
+        <!-- PROFILE -->
+
+        <div class="profile" id="about">
+
+            <img src="images/karla.jpg"
+                 class="profile-picture"
+                 alt="Karla's profile picture">
+
+            <div>
+
+                <h2>Hello, I'm Karla!</h2>
+
+                <p>
+                    <b>Computer Science Student</b>
+                </p>
+
+                <p>
+                    Welcome to my personal website!
+                    I love learning new things,
+                    traveling and staying active.
+                </p>
+
+                <p>
+                    I enjoy discovering new cultures,
+                    exploring different places and
+                    creating unforgettable memories.
+                </p>
+
+                <p>
+                    This website is a little collection
+                    of my interests, experiences and goals.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- HOBBIES AND GOALS -->
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h2>My Hobbies</h2>
+
+                <ul>
+
+                    <li>Running</li>
+
+                    <li>Traveling</li>
+
+                    <li>Cooking</li>
+
+                    <li>Listening to Music</li>
+
+                    <li>Learning Languages</li>
+
+                </ul>
+
+            </div>
+
+            <div class="card">
+
+                <h2>My Goals</h2>
+
+                <ul>
+
+                    <li>Improve my coding skills</li>
+
+                    <li>Explore new countries</li>
+
+                    <li>Continue learning</li>
+
+                    <li>Run more marathons</li>
+
+                    <li>
+                        Grow personally and academically
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- FAVORITE THINGS -->
+
+        <div class="section">
+
+            <h2>✿ My Favorite Things</h2>
+
+            <div class="favorite-tags">
+
+                <span>Pink</span>
+
+                <span>Coffee</span>
+
+                <span>Travel</span>
+
+                <span>Music</span>
+
+                <span>Running</span>
+
+                <span>Cats</span>
+
+            </div>
+
+        </div>
+
+        <!-- MY SKILLS -->
+
+        <section class="section" id="skills">
+
+            <h2>My Skills</h2>
+
+            <p>
+                Skills I am developing throughout
+                my Computer Science studies.
+            </p>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">💻</div>
+
+                    <h3>HTML</h3>
+
+                    <p>
+                        Creating and organizing
+                        website content.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">🎨</div>
+
+                    <h3>CSS</h3>
+
+                    <p>
+                        Designing responsive
+                        and attractive websites.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">⚡</div>
+
+                    <h3>JavaScript</h3>
+
+                    <p>
+                        Adding interactive
+                        features to websites.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">⌨️</div>
+
+                    <h3>C#</h3>
+
+                    <p>
+                        Learning programming logic,
+                        loops and conditions.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">📂</div>
+
+                    <h3>GitHub</h3>
+
+                    <p>
+                        Managing code and
+                        programming projects.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">🧠</div>
+
+                    <h3>Problem Solving</h3>
+
+                    <p>
+                        Developing logical thinking
+                        and finding solutions.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MY LANGUAGES -->
+
+        <section class="section" id="languages">
+
+            <h2>My Languages</h2>
+
+            <p>
+                Learning languages helps me connect
+                with people from different cultures.
+            </p>
+
+            <div class="languages-grid">
+
+                <div class="language-card">
+
+                    <div class="language-icon">🇨🇴</div>
+
+                    <h3>Spanish</h3>
+
+                    <p class="language-level">Native</p>
+
+                    <p>Hola</p>
+
+                </div>
+
+                <div class="language-card">
+
+                    <div class="language-icon">🇨🇦</div>
+
+                    <h3>English</h3>
+
+                    <p class="language-level">Fluent</p>
+
+                    <p>Hello</p>
+
+                </div>
+
+                <div class="language-card">
+
+                    <div class="language-icon">🇫🇷</div>
+
+                    <h3>French</h3>
+
+                    <p class="language-level">Fluent</p>
+
+                    <p>Bonjour</p>
+
+                </div>
+
+                <div class="language-card">
+
+                    <div class="language-icon">🇧🇷</div>
+
+                    <h3>Portuguese</h3>
+
+                    <p class="language-level">Beginner</p>
+
+                    <p>Olá</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MY CATS -->
+
+        <section class="section" id="cats">
+
+            <h2>Meet My Cats 🐾</h2>
+
+            <p>
+                Meet two very special members
+                of my little family.
+            </p>
+
+            <div class="cats-grid">
+
+                <div class="cat-card">
+
+                    <img src="images/kiwi.jpeg"
+                         alt="My cat Kiwi"
+                         onclick="openImage(this)">
+
+                    <h3>Kiwi</h3>
+
+                    <p>
+                        My beautiful little companion.
+                        Kiwi makes my days happier
+                        and more special.
+                    </p>
+
+                </div>
+
+                <div class="cat-card">
+
+                    <img src="images/uvita.jpeg"
+                         alt="My cat Uvita"
+                         onclick="openImage(this)">
+
+                    <h3>Uvita</h3>
+
+                    <p>
+                        Another little member of
+                        my family who brings
+                        happiness into my life.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TRAVEL GALLERY -->
+
+        <section class="travel-section" id="travel">
+
+            <h2>My Travel Adventures</h2>
+
+            <p>
+                Exploring the world, learning about
+                different cultures and creating memories.
+            </p>
+
+            <p>3 Countries | 11 Photos</p>
+
+            <!-- COUNTRY BUTTONS -->
+
+            <div class="travel-buttons">
+
+                <button class="active"
+                        onclick="showCountry('all', this)">
+
+                    All
+
+                </button>
+
+                <button onclick="showCountry('brazil', this)">
+
+                    Brazil
+
+                </button>
+
+                <button onclick="showCountry('mexico', this)">
+
+                    Mexico
+
+                </button>
+
+                <button onclick="showCountry('peru', this)">
+
+                    Peru
+
+                </button>
+
+            </div>
+
+            <!-- BRAZIL -->
+
+            <div class="country" id="brazil">
+
+                <h3>Brazil 🇧🇷</h3>
+
+                <p>
+                    A country full of colors, nature,
+                    music and beautiful memories.
+                </p>
+
+                <div class="photo-grid">
+
+                    <img src="images/brazil1.jpeg"
+                         alt="My trip to Brazil - Photo 1"
+                         onclick="openImage(this)">
+
+                    <img src="images/brazil2.jpeg"
+                         alt="My trip to Brazil - Photo 2"
+                         onclick="openImage(this)">
+
+                    <img src="images/brazil3.jpeg"
+                         alt="My trip to Brazil - Photo 3"
+                         onclick="openImage(this)">
+
+                </div>
+
+            </div>
+
+            <!-- MEXICO -->
+
+            <div class="country" id="mexico">
+
+                <h3>Mexico 🇲🇽</h3>
+
+                <p>
+                    Beautiful landscapes, delicious food
+                    and a rich cultural history.
+                </p>
+
+                <div class="photo-grid">
+
+                    <img src="images/mexico1.jpeg"
+                         alt="My trip to Mexico - Photo 1"
+                         onclick="openImage(this)">
+
+                    <img src="images/mexico2.jpeg"
+                         alt="My trip to Mexico - Photo 2"
+                         onclick="openImage(this)">
+
+                    <img src="images/mexico3.jpeg"
+                         alt="My trip to Mexico - Photo 3"
+                         onclick="openImage(this)">
+
+                    <img src="images/mexico4.jpeg"
+                         alt="My trip to Mexico - Photo 4"
+                         onclick="openImage(this)">
+
+                </div>
+
+            </div>
+
+            <!-- PERU -->
+
+            <div class="country" id="peru">
+
+                <h3>Peru 🇵🇪</h3>
+
+                <p>
+                    Unforgettable mountains, history,
+                    traditional food and adventures.
+                </p>
+
+                <div class="photo-grid">
+
+                    <img src="images/peru1.jpeg"
+                         alt="My trip to Peru - Photo 1"
+                         onclick="openImage(this)">
+
+                    <img src="images/peru2.jpeg"
+                         alt="My trip to Peru - Photo 2"
+                         onclick="openImage(this)">
+
+                    <img src="images/peru3.jpeg"
+                         alt="My trip to Peru - Photo 3"
+                         onclick="openImage(this)">
+
+                    <img src="images/peru4.jpeg"
+                         alt="My trip to Peru - Photo 4"
+                         onclick="openImage(this)">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TRAVEL BUCKET LIST -->
+
+        <section class="section" id="bucket-list">
+
+            <h2>My Travel Bucket List ✈</h2>
+
+            <p>
+                Places I would love to visit
+                and explore in the future.
+            </p>
+
+            <div class="bucket-container">
+
+                <div class="bucket-input">
+
+                    <input type="text"
+                           id="destinationInput"
+                           placeholder="Enter a destination"
+                           aria-label="New destination"
+                           maxlength="100">
+
+                    <button class="add-button"
+                            onclick="addDestination()">
+
+                        Add
+
+                    </button>
+
+                </div>
+
+                <ul id="destinationList"></ul>
+
+                <div class="progress-container">
+
+                    <div id="progressBar"></div>
+
+                </div>
+
+                <p id="destinationCounter"
+                   aria-live="polite"></p>
+
+                <small>
+                    Your destinations are saved in
+                    this browser when storage is available.
+                </small>
+
+            </div>
+
+        </section>
+
+        <!-- IMAGE PREVIEW -->
+
+        <div class="image-preview"
+             id="imagePreview"
+             onclick="closeImage()">
+
+            <button class="close"
+                    aria-label="Close image"
+                    onclick="closeImage()">
+
+                &times;
+
+            </button>
+
+            <img id="previewPhoto"
+                 alt="Enlarged photograph"
+                 onclick="event.stopPropagation()">
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <section class="section" id="contact">
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Thank you for visiting my little website!
+            </p>
+
+            <form class="contact-form"
+                  onsubmit="submitForm(event)">
+
+                <div class="form-row">
+
+                    <label for="name">
+
+                        Full Name:
+
+                    </label>
+
+                    <input type="text"
+                           id="name"
+                           placeholder="Enter your name"
+                           required>
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="favorite_color">
+
+                        Favorite Color:
+
+                    </label>
+
+                    <input type="color"
+                           id="favorite_color"
+                           value="#e9b7d1">
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="email">
+
+                        Email:
+
+                    </label>
+
+                    <input type="email"
+                           id="email"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="phone_number">
+
+                        Phone Number:
+
+                    </label>
+
+                    <input type="tel"
+                           id="phone_number"
+                           placeholder="Enter your phone number">
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="message">
+
+                        Message:
+
+                    </label>
+
+                    <textarea id="message"
+                              rows="5"
+                              placeholder="Write your message"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit"
+                        class="submit-button">
+
+                    Submit
+
+                </button>
+
+                <p id="form-message"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- BACK TO TOP -->
+
+        <div style="text-align: center;">
+
+            <a href="#home" class="back-to-top">
+
+                Back to Top ↑
+
+            </a>
+
+        </div>
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>Made by Karla ♡</p>
+
+            <p>Computer Science - Final Website Project</p>
+
+            <p>&copy; 2026 Karla's World</p>
+
+        </footer>
+
+    </main>
+
+  
+
+          <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
